@@ -1,0 +1,42 @@
+#######################################
+# Syntax Coloring Map For MultiSonic
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+MultiSonic	KEYWORD1
+SensorConfig	KEYWORD1
+MeasurementResult	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+readSensors	KEYWORD2
+readSensorsFiltered	KEYWORD2
+calibrateSensors	KEYWORD2
+setTemperature	KEYWORD2
+setTimeout	KEYWORD2
+getLastError	KEYWORD2
+getErrorString	KEYWORD2
+enableDebug	KEYWORD2
+printDiagnostics	KEYWORD2
+getSensorCount	KEYWORD2
+isValidSensor	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+MULTISONIC_SUCCESS	LITERAL1
+MULTISONIC_TIMEOUT	LITERAL1
+MULTISONIC_INVALID_SENSOR	LITERAL1
+MULTISONIC_CALIBRATION_ERROR	LITERAL1
+MULTISONIC_MEMORY_ERROR	LITERAL1
+MAX_SENSORS	LITERAL1
+DEFAULT_TIMEOUT_US	LITERAL1
+MIN_DISTANCE_CM	LITERAL1
+MAX_DISTANCE_CM	LITERAL1
