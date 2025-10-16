@@ -1,0 +1,35 @@
+# Fritzing Diagram Placeholder
+
+This file would contain the Fritzing diagram for a 3-sensor MultiSonic setup.
+
+## Wiring Diagram Description
+
+### Components:
+- 1x Arduino Uno
+- 3x HC-SR04 Ultrasonic Sensors
+- Breadboard and jumper wires
+
+### Connections:
+```
+Arduino Uno    HC-SR04 #1    HC-SR04 #2    HC-SR04 #3
+-----------    ----------    ----------    ----------
+5V       ----> VCC           VCC           VCC
+GND      ----> GND           GND           GND
+Pin 7    ----> Trig          Trig          Trig
+Pin 8    ----> Echo
+Pin 6    -----------------> Echo
+Pin 4    ---------------------------> Echo
+```
+
+### Notes:
+- All sensors share the same trigger pin (Pin 7)
+- Each sensor has its own echo pin
+- Power all sensors from Arduino 5V (sufficient for 3 sensors)
+- For more than 3 sensors, consider external 5V power supply
+
+To create the actual Fritzing file:
+1. Open Fritzing software
+2. Add components: Arduino Uno + 3x HC-SR04 sensors
+3. Wire according to the diagram above
+4. Export as .fzz file
+5. Replace this placeholder with the actual file
